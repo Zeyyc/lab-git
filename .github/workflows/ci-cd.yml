@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   ci:
-    runs-on: ubuntu-lastest               
+    runs-on: ubuntu-latest               
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v5
